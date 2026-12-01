@@ -14,5 +14,7 @@ Useful collections and plugins to explore alongside the workflows in this repo. 
 - [Superpowers](https://github.com/obra/superpowers): an opinionated development workflow built from skills, with setup instructions for Claude Code and Codex.
 - [Context7](https://github.com/upstash/context7): documentation retrieval for coding agents, available through integrations described in its repo.
 - [Vercel Agent Skills](https://github.com/vercel-labs/agent-skills): skills for React, Next.js, web design, and deployment workflows.
+- [Impeccable](https://github.com/pbakaus/impeccable): design guidance and tools for improving and critiquing interfaces with coding agents.
+- [Inspo](https://github.com/Nutlope/inspo): an MCP server for searching real website examples for design inspiration.
 
 These are links, not blanket recommendations to install everything. Try one when it solves a problem you have, and share what worked for you.
