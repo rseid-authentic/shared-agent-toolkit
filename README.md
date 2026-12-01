@@ -8,10 +8,10 @@ This is a collection, not a single prescribed way to work. Different takes on th
 
 | Skill | What it does | Compatibility |
 | --- | --- | --- |
-| [review](skills/review/SKILL.md) | Reviews a change for concrete bugs and contract breaks. | Portable draft; Claude Code and Codex testing welcome. |
+| [review](skills/review/SKILL.md) | Example of a current PR review workflow. | Claude Code; contains project-specific paths and instructions to adapt. |
 | [debug](skills/debug/SKILL.md) | Investigates unexpected behavior using evidence and focused experiments. | Portable draft; Claude Code and Codex testing welcome. |
 
-The review starter adapts a Claude review workflow developed by Ryan and Evandro; the debug starter adapts an existing personal workflow. Both remove project-specific details and are drafts to improve with real-world experience. Please share your own favorites and variations.
+The review skill is an example of a current workflow, not a one-size-fits-all setup. It includes project-specific context and references to other local skills; adapt it to your environment. Please share your own favorites and variations.
 
 ## Getting started
 
